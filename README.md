@@ -96,6 +96,13 @@ python evaluate.py
 ```
 
 ---
+
+## Contributors
+
+- [V Shreya](https://github.com/ShreyaVijaykumar)
+- [Shaik Arbaaz](https://github.com/ShaikArbaaz)
+  
+---
 ## 🔑 Keywords
 #AI #DeepLearning #ExplainableAI #XAI #CNN #MedicalAI #Pathology #MedicalImaging  
 #PyTorch #PathMNIST #LightweightAI #ScalableAI #EdgeAI #OpenSourceAI #MLforHealth  
